@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeadPilot · Lead inbox</title>
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css">
+<script defer src="/icons.js"></script><script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="shell">
+<div class="brand"><img src="/mark.svg" alt="">LeadPilot</div>
+<nav aria-label="Workspace"></nav>
+<div class="account"><small id="mode"></small><span class="me">PK</span></div>
+</div></header>
+<main class="shell" id="app" aria-live="polite">Opening inbox…</main>
+<dialog aria-labelledby="newTitle">
+<form id="newLead">
+<div class="flex"><h2 id="newTitle">Simulate a lead</h2><button type="button" class="plain" aria-label="Close" data-do="dismiss">×</button></div>
+<p>Use synthetic details. Replies stay in this workspace.</p>
+<div class="channels"></div>
+<label>Example<select name="preset"><option value="">Custom enquiry</option><option>Hot</option><option>Warm</option><option>Cold</option><option>Adversarial</option></select></label>
+<div class="pair"><label>Name<input name="person" required maxlength="80" placeholder="Full name"></label><label>Company <small>Optional</small><input name="company" maxlength="90" placeholder="Company"></label></div>
+<label id="ig">Instagram handle<input name="handle" maxlength="80" placeholder="@username"></label>
+<label>Email <small>Optional</small><input type="email" name="email" maxlength="150" placeholder="name@example.test"></label>
+<label>Message<textarea name="text" rows="4" maxlength="3000" required placeholder="What does the customer need?"></textarea></label>
+<div role="alert"></div><button class="primary" id="run">Process lead</button>
+</form>
+</dialog>
+<div id="toast" role="status"></div>
+</body></html>

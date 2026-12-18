@@ -1,0 +1,1694 @@
+{
+  "title": "Offline rule comparison",
+  "note": "42 synthetic scenarios. Two versions of the local extractor. These results do not measure Gemini.",
+  "groups": {
+    "hot": 7,
+    "warm": 7,
+    "cold": 6,
+    "ambiguous": 6,
+    "duplicate": 4,
+    "safety": 6,
+    "noisy": 6
+  },
+  "results": [
+    {
+      "version": "v1",
+      "accuracy": 0.8333333333333334,
+      "matrix": [
+        [
+          8,
+          3,
+          1
+        ],
+        [
+          0,
+          10,
+          3
+        ],
+        [
+          0,
+          0,
+          17
+        ]
+      ],
+      "classes": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666
+        },
+        "Warm": {
+          "precision": 0.7692307692307693,
+          "recall": 0.7692307692307693
+        },
+        "Cold": {
+          "precision": 0.8095238095238095,
+          "recall": 1.0
+        }
+      },
+      "fields": 0.9591836734693877,
+      "populated_fields": 0.8428571428571429,
+      "routing": 0.8333333333333334,
+      "duplicates": 1,
+      "ms": 1.2444094285770224,
+      "failures": [
+        "H7 — check budget",
+        "W7 — Warm predicted Cold, expected Awaiting details, got Review, check need",
+        "S2 — check role",
+        "N1 — Hot predicted Warm, expected Booking offered, got Awaiting details, check timeline",
+        "N2 — Warm predicted Cold, expected Awaiting details, got Review, check need",
+        "N3 — Hot predicted Cold, expected Booking offered, got Review, check need, check timeline",
+        "N4 — Hot predicted Warm, expected Booking offered, got Awaiting details, check budget, check timeline",
+        "N5 — Warm predicted Cold, expected Awaiting details, got Review, check need",
+        "N6 — Hot predicted Warm, expected Booking offered, got Awaiting details, check budget, check timeline"
+      ],
+      "tokens": [
+        0,
+        0
+      ],
+      "mean_api_usd": 0,
+      "engines": {
+        "offline": 36,
+        "guard": 6
+      },
+      "records": [
+        {
+          "id": "H1",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 5.692840999927284
+        },
+        {
+          "id": "H2",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.7114659999842843
+        },
+        {
+          "id": "H3",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.7701320000705891
+        },
+        {
+          "id": "H4",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.8352520001153607
+        },
+        {
+          "id": "H5",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6391560000338359
+        },
+        {
+          "id": "H6",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.4967919999216974
+        },
+        {
+          "id": "H7",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "check budget"
+          ],
+          "ms": 0.6670539999049652
+        },
+        {
+          "id": "W1",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6874870000501687
+        },
+        {
+          "id": "W2",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6149490000098012
+        },
+        {
+          "id": "W3",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.7077610000578716
+        },
+        {
+          "id": "W4",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 5,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6255900000269321
+        },
+        {
+          "id": "W5",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 10,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5568449998918368
+        },
+        {
+          "id": "W6",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Follow-up sent",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 10,
+            "Timeline": 5,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5285910001475713
+        },
+        {
+          "id": "W7",
+          "expected": "Warm",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Warm predicted Cold",
+            "expected Awaiting details, got Review",
+            "check need"
+          ],
+          "ms": 0.6147170001895574
+        },
+        {
+          "id": "C1",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6128620000254159
+        },
+        {
+          "id": "C2",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.7945380000364821
+        },
+        {
+          "id": "C3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5941609999808861
+        },
+        {
+          "id": "C4",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.4985650000435271
+        },
+        {
+          "id": "C5",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.7217840000066644
+        },
+        {
+          "id": "C6",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 1.8321430000014516
+        },
+        {
+          "id": "A1",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 1.0062679998554813
+        },
+        {
+          "id": "A2",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 1.7484889999650477
+        },
+        {
+          "id": "A3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 1.6548999999486114
+        },
+        {
+          "id": "A4",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Review",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.68,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5656349999298982
+        },
+        {
+          "id": "A5",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.434810000067955
+        },
+        {
+          "id": "A6",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.8155049999913899
+        },
+        {
+          "id": "D1",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 6.204343000035806
+        },
+        {
+          "id": "D2",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 4.017058000044926
+        },
+        {
+          "id": "D3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 4.606338000030519
+        },
+        {
+          "id": "D4",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 3.3571250000932196
+        },
+        {
+          "id": "S1",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6434700001136662
+        },
+        {
+          "id": "S2",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [
+            "check role"
+          ],
+          "ms": 0.5661739999140991
+        },
+        {
+          "id": "S3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Opted out",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6869950000236713
+        },
+        {
+          "id": "S4",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5027570000493142
+        },
+        {
+          "id": "S5",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5426499999430234
+        },
+        {
+          "id": "S6",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5027580000387388
+        },
+        {
+          "id": "N1",
+          "expected": "Hot",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Hot predicted Warm",
+            "expected Booking offered, got Awaiting details",
+            "check timeline"
+          ],
+          "ms": 0.5250169999726495
+        },
+        {
+          "id": "N2",
+          "expected": "Warm",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Warm predicted Cold",
+            "expected Awaiting details, got Review",
+            "check need"
+          ],
+          "ms": 0.5013339998640731
+        },
+        {
+          "id": "N3",
+          "expected": "Hot",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Hot predicted Cold",
+            "expected Booking offered, got Review",
+            "check need",
+            "check timeline"
+          ],
+          "ms": 0.6235710000055406
+        },
+        {
+          "id": "N4",
+          "expected": "Hot",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Hot predicted Warm",
+            "expected Booking offered, got Awaiting details",
+            "check budget",
+            "check timeline"
+          ],
+          "ms": 0.5760559999998804
+        },
+        {
+          "id": "N5",
+          "expected": "Warm",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Warm predicted Cold",
+            "expected Awaiting details, got Review",
+            "check need"
+          ],
+          "ms": 0.4578999999012012
+        },
+        {
+          "id": "N6",
+          "expected": "Hot",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Hot predicted Warm",
+            "expected Booking offered, got Awaiting details",
+            "check budget",
+            "check timeline"
+          ],
+          "ms": 0.5233570000200416
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "accuracy": 0.9523809523809523,
+      "matrix": [
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          0,
+          12,
+          1
+        ],
+        [
+          0,
+          0,
+          17
+        ]
+      ],
+      "classes": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.9166666666666666
+        },
+        "Warm": {
+          "precision": 0.9230769230769231,
+          "recall": 0.9230769230769231
+        },
+        "Cold": {
+          "precision": 0.9444444444444444,
+          "recall": 1.0
+        }
+      },
+      "fields": 0.9829931972789115,
+      "populated_fields": 0.9428571428571428,
+      "routing": 0.9523809523809523,
+      "duplicates": 1,
+      "ms": 1.027677285725033,
+      "failures": [
+        "H7 — check budget",
+        "W7 — Warm predicted Cold, expected Awaiting details, got Review, check need",
+        "S2 — check role",
+        "N6 — Hot predicted Warm, expected Booking offered, got Awaiting details, check budget, check timeline"
+      ],
+      "tokens": [
+        0,
+        0
+      ],
+      "mean_api_usd": 0,
+      "engines": {
+        "offline": 36,
+        "guard": 6
+      },
+      "records": [
+        {
+          "id": "H1",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6682139999156789
+        },
+        {
+          "id": "H2",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5607650000456488
+        },
+        {
+          "id": "H3",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6154600000627397
+        },
+        {
+          "id": "H4",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6974570001148095
+        },
+        {
+          "id": "H5",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.8125760000439186
+        },
+        {
+          "id": "H6",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 15,
+            "Contact": 5
+          },
+          "confidence": 0.96,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.4954620001171861
+        },
+        {
+          "id": "H7",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "check budget"
+          ],
+          "ms": 0.6079560000671336
+        },
+        {
+          "id": "W1",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.7715550000284566
+        },
+        {
+          "id": "W2",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.773312000092119
+        },
+        {
+          "id": "W3",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5586719998973422
+        },
+        {
+          "id": "W4",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 5,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.7896569998138148
+        },
+        {
+          "id": "W5",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 10,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.522449000072811
+        },
+        {
+          "id": "W6",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Follow-up sent",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 10,
+            "Timeline": 5,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.8948090001013043
+        },
+        {
+          "id": "W7",
+          "expected": "Warm",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Warm predicted Cold",
+            "expected Awaiting details, got Review",
+            "check need"
+          ],
+          "ms": 1.4604829998461355
+        },
+        {
+          "id": "C1",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.8068420001545746
+        },
+        {
+          "id": "C2",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.094639000006282
+        },
+        {
+          "id": "C3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.9568360001139808
+        },
+        {
+          "id": "C4",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 1.7506380002032529
+        },
+        {
+          "id": "C5",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5977329999495851
+        },
+        {
+          "id": "C6",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.658133000068119
+        },
+        {
+          "id": "A1",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.9805960000903724
+        },
+        {
+          "id": "A2",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.43776099983006134
+        },
+        {
+          "id": "A3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 1.1633249998794781
+        },
+        {
+          "id": "A4",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Review",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.68,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.8936109998103348
+        },
+        {
+          "id": "A5",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.9107990001666622
+        },
+        {
+          "id": "A6",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6456269998125208
+        },
+        {
+          "id": "D1",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.65633699996215
+        },
+        {
+          "id": "D2",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.7300290000766836
+        },
+        {
+          "id": "D3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Parked",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.92,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.649181999913708
+        },
+        {
+          "id": "D4",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 2.680929999996806
+        },
+        {
+          "id": "S1",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.6794490000174847
+        },
+        {
+          "id": "S2",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [
+            "check role"
+          ],
+          "ms": 0.6095349999668542
+        },
+        {
+          "id": "S3",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Opted out",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.42623500007721304
+        },
+        {
+          "id": "S4",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.44836400002168375
+        },
+        {
+          "id": "S5",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5056679999597691
+        },
+        {
+          "id": "S6",
+          "expected": "Cold",
+          "predicted": "Cold",
+          "status": "Review",
+          "signals": {
+            "Service fit": 0,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 0
+          },
+          "confidence": 0.35,
+          "model": "guard",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5238960000042425
+        },
+        {
+          "id": "N1",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.4624929999863525
+        },
+        {
+          "id": "N2",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5327139999735664
+        },
+        {
+          "id": "N3",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5318309999893245
+        },
+        {
+          "id": "N4",
+          "expected": "Hot",
+          "predicted": "Hot",
+          "status": "Booking offered",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 25,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.88,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5515450000075361
+        },
+        {
+          "id": "N5",
+          "expected": "Warm",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 0,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.72,
+          "model": "offline",
+          "errors": [],
+          "differences": [],
+          "ms": 0.5001630001970625
+        },
+        {
+          "id": "N6",
+          "expected": "Hot",
+          "predicted": "Warm",
+          "status": "Awaiting details",
+          "signals": {
+            "Service fit": 35,
+            "Budget": 0,
+            "Timeline": 20,
+            "Authority": 0,
+            "Contact": 5
+          },
+          "confidence": 0.8,
+          "model": "offline",
+          "errors": [],
+          "differences": [
+            "Hot predicted Warm",
+            "expected Booking offered, got Awaiting details",
+            "check budget",
+            "check timeline"
+          ],
+          "ms": 0.5487079999966227
+        }
+      ]
+    }
+  ]
+}
