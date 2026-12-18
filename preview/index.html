@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A static, read-only preview of the LeadPilot lead qualification workspace.">
+<title>LeadPilot · Static preview</title>
+<style>
+:root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#17213a;background:#f7f8fc;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;font-size:14px;line-height:1.5}
+header{background:#fff;border-bottom:1px solid #e3e7ef}
+.shell{width:min(1180px,92%);margin:auto}
+.bar{height:70px;display:flex;align-items:center;gap:46px}
+.brand{font-size:23px;font-weight:700;letter-spacing:-1px}
+.nav{display:flex;align-self:stretch;align-items:center;gap:28px;color:#4256e7;font-weight:600}
+.account{margin-left:auto;color:#667087;font-size:12px}
+main{padding:32px 0}
+.notice{padding:12px 15px;border:1px solid #dfe5ff;border-radius:10px;background:#f0f3ff;color:#394bbe;margin-bottom:24px}
+.heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+h1{font-size:30px;letter-spacing:-1px;margin:0}
+.label{color:#667087;font-size:12px}
+.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(310px,.8fr);gap:20px;align-items:start}
+.panel{background:#fff;border:1px solid #e3e7ef;border-radius:15px;overflow:hidden}
+.panel-head{padding:16px 20px;border-bottom:1px solid #e3e7ef;font-weight:600}
+.row{display:grid;grid-template-columns:1.5fr .8fr .9fr;gap:12px;align-items:center;padding:17px 20px;border-bottom:1px solid #eef0f5}
+.row:last-child{border-bottom:0}
+.person{font-weight:600}
+.company,.muted{color:#667087;font-size:12px}
+.badge{display:inline-block;width:max-content;border-radius:20px;padding:4px 9px;font-size:12px;color:#c34125;background:#ffebe5}
+.badge.warm{color:#996008;background:#fff3d8}
+.badge.cold{color:#3d61be;background:#ebf2ff}
+.detail{padding:22px}
+h2{font-size:19px;margin:0 0 3px}
+h3{font-size:14px;margin:22px 0 10px}
+.score{font-size:29px;font-weight:700;margin:17px 0 5px}
+.meter{height:7px;background:#edf0fa;border-radius:8px;overflow:hidden}
+.meter span{display:block;width:82%;height:100%;background:#5266f5}
+.facts{display:grid;grid-template-columns:1fr auto;gap:10px 12px;font-size:13px}
+.facts dt{color:#667087}.facts dd{margin:0;text-align:right}
+.readonly{margin-top:20px;padding:13px;border-radius:10px;background:#f4f6ff;color:#465577;font-size:12px}
+footer{padding:16px 0 30px;color:#667087;font-size:12px}
+@media(max-width:700px){.shell{width:94%}.bar{height:auto;min-height:64px;gap:18px;flex-wrap:wrap;padding:12px 0}.nav{order:3;width:100%;height:38px}.account{font-size:11px}.layout{grid-template-columns:1fr}.heading{align-items:flex-start;gap:10px;flex-direction:column}h1{font-size:26px}.row{grid-template-columns:1.2fr .8fr;gap:8px}.row .status{grid-column:2}.row .badge{grid-column:2;grid-row:1}}
+</style>
+</head>
+<body>
+<header>
+  <div class="shell bar">
+    <div class="brand">◈ LeadPilot</div>
+    <nav class="nav" aria-label="Preview sections"><span>Inbox</span><span>Review queue</span><span>Evaluation</span></nav>
+    <div class="account">Static preview · Read only</div>
+  </div>
+</header>
+<main class="shell">
+  <div class="notice"><strong>Static preview</strong> — sample data only. This page has no interactive actions, API, or persistent storage.</div>
+  <div class="heading"><h1>Lead inbox</h1><span class="label">Synthetic sample records · Offline qualification</span></div>
+  <div class="layout">
+    <section class="panel" aria-label="Synthetic lead list">
+      <div class="panel-head">Recent leads</div>
+      <div class="row"><div><div class="person">Riya Sen</div><div class="company">Vivid Labs · Website</div></div><span class="badge">Hot</span><span class="status">New · 2m ago</span></div>
+      <div class="row"><div><div class="person">Dev Joshi</div><div class="company">River Works · Instagram</div></div><span class="badge warm">Warm</span><span class="status">Review · 18m ago</span></div>
+      <div class="row"><div><div class="person">Maya Rao</div><div class="company">Lake College · Website</div></div><span class="badge cold">Cold</span><span class="status">Qualified · 1h ago</span></div>
+    </section>
+    <aside class="panel detail" aria-label="Example lead details">
+      <div class="label">Selected synthetic lead</div>
+      <h2>Riya Sen</h2>
+      <div class="muted">Vivid Labs · Website</div>
+      <div class="score">82 <span class="muted">/ 100</span></div>
+      <div class="meter" aria-label="Example score: 82 out of 100"><span></span></div>
+      <h3>Qualification</h3>
+      <dl class="facts">
+        <dt>Service</dt><dd>Mobile app</dd>
+        <dt>Budget</dt><dd>₹95,000</dd>
+        <dt>Timeline</dt><dd>2 weeks</dd>
+        <dt>Confidence</dt><dd>High</dd>
+      </dl>
+      <div class="readonly">No customer is contacted. Actions and lead processing are disabled in this preview.</div>
+    </aside>
+  </div>
+  <footer>LeadPilot · Phase 1 · All names and details shown here are synthetic.</footer>
+</main>
+</body>
+</html>

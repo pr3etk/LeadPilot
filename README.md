@@ -14,6 +14,10 @@ py -3.12 -m venv .venv
 
 Open http://127.0.0.1:8000/ in a browser. Keep this terminal open. Ctrl+C stops the server. On macOS/Linux run `python3.12 -m venv .venv`, `source .venv/bin/activate`, `python -m pip install -r requirements.txt` and `python app.py`. No Node build or cloud account is needed for offline mode. If using a Windows venv without activation, substitute `.\.venv\Scripts\python.exe` for `python` below.
 
+## Static Vercel preview
+
+The `preview/` folder is a standalone, read-only page with synthetic sample data. It does not include the Python API, interactive actions, or persistent storage. Deploy only that folder with the Vercel CLI by running `npx vercel --prod` from inside `preview/`; do not deploy the project root as a public app.
+
 ## Try it
 
 Open **Simulate lead**. Select a channel and choose a preset. Process the lead. Use **Conversation** to enter a synthetic customer's reply, or **Activity** for transitions, signal weights, masked contact data and provider metadata. Try Hot then reply 1, Warm then reply “₹90k in 3 weeks”, Cold, and Adversarial. Accept and close the last case in **Review queue**. New examples use fresh contact aliases. To demonstrate a merge, reuse a synthetic email on both channels. A new submission is a new event even when the same contact is used.
